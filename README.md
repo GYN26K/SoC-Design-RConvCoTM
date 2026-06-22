@@ -10,7 +10,7 @@ Future RTL modifications and feature additions will be developed in separate bra
 
 ### RTL Verification Resources
 
-The `RCTM_DV` directory (partch-04) contains all files required for RTL verification, including:
+The `RCTM_DV` directory (patch-04) contains all files required for RTL verification, including:
 
 * RTL source files used during simulation.
 * MNIST test images.
